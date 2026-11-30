@@ -1,0 +1,21 @@
+HASIL EVALUASI CNN RAVDESS
+
+Accuracy  : 49.58%
+Precision : 51.68%
+Recall    : 47.66%
+F1-Score  : 45.58%
+
+              precision    recall  f1-score   support
+
+       angry     0.7931    0.7188    0.7541        32
+        calm     0.3784    0.8750    0.5283        32
+     disgust     0.7500    0.4688    0.5769        32
+     fearful     0.5526    0.6562    0.6000        32
+       happy     0.7778    0.2188    0.3415        32
+     neutral     0.3000    0.1875    0.2308        16
+         sad     0.1176    0.0625    0.0816        32
+   surprised     0.4651    0.6250    0.5333        32
+
+    accuracy                         0.4958       240
+   macro avg     0.5168    0.4766    0.4558       240
+weighted avg     0.5313    0.4958    0.4708       240

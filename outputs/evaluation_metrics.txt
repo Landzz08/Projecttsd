@@ -1,0 +1,6 @@
+EVALUASI CNN RAVDESS
+====================
+Accuracy: 49.58%
+Precision: 51.68%
+Recall: 47.66%
+F1-Score: 45.58%
