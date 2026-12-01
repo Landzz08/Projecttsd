@@ -4,3 +4,4 @@ __pycache__/
 .streamlit/secrets.toml
 outputs/ravdess_mel_dataset.npz
 outputs/split_dataset.npz
+dataset/
